@@ -7,5 +7,5 @@ Além disso, pretendo adicionar um botão para colocar os números à direita ou
 # Outras informações legais (no sentido de curiosidades)
 Eu também pensei em colocar a calculadora para celular, mas acabei tendo problemas com o net 8.0, então eu não fiz.
 Inicialmente queria fazer uma calculadora para colocar o número ao quadrado, mas era em C e como (pelo menos nas minhas celeções) o vs não tem C eu resolvi fazer uma calculadora (:
-#Obrigado por usar
+# Obrigado por usar
 Se ainda não baixou a calculadora, [baixe aqui](https://github.com/Isaaclindo123/Calculadora/releases/download/Calculadora.NET/IsaCalcInstaller.exe)
