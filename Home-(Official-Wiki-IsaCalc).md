@@ -9,7 +9,7 @@
 - [Exe IsaCalc](https://github.com/Isaaclindo123/Calculadora/releases/download/Calculadora.NET/IsaCalc.exe) Obs: direto, mas não comprovado, recomendo apenas para testes
 
 ## Info
-[Mais Informação aqui](url)
+[Mais Informação aqui](https://github.com/Isaaclindo123/Calculadora/wiki/Informa%C3%A7%C3%B5es-(Wiki-Official-IsaCalc))
 
 
 
